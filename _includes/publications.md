@@ -5,6 +5,53 @@
     <li>
       <div class="pub-row">
         <div class="col-sm-3 abbr" style="position: relative;">
+          <img src="./assets/img/publications/TRACER.png" class="teaser img-fluid z-depth-1" alt="TRACER preserves detail across video frames compared with the quantized baseline." />
+        </div>
+        <div class="col-sm-9" style="position: relative;">
+          <div class="title">
+            <a href="https://arxiv.org/abs/2612.35525" style="color: rgba(52, 99, 192, 0.92);">
+              TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models
+            </a>
+          </div>
+          Yufeng Yuan*, <a href='https://list0830.github.io'>Shuaiting Li</a>*, <a href='https://oiiiwjh.github.io/'>Jiahao Wang</a>, <a href='https://jingyechen.github.io'>Jingye Chen</a>, <a href='https://github.com/qiuyu96'>Qiuyu Wang</a>, <a href='https://ken-ouyang.github.io'>Hao Ouyang</a>, <a href='https://shenyujun.github.io'>Yujun Shen</a>, <a href='https://person.zju.edu.cn/en/7fj86kj'>Haibin Shen</a>, <a href='https://yoyo000.github.io/'>Yao Yao</a>†
+          <div class="periodical"><em><strong>arXiv 2026 (* equal contribution)</strong></em></div>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2612.35525" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
+            <a href="https://felixyuan-yf.github.io/TRACER/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project page</a>
+            <a href="https://github.com/FelixYuan-YF/TRACER" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Github</a>
+            <a href="https://huggingface.co/FelixYuan-YF/TRACER" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">HuggingFace</a>
+            <img src="https://img.shields.io/github/stars/FelixYuan-YF/TRACER?style=social" style="margin-top:1px; vertical-align:middle;" alt="TRACER GitHub stars" />
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="pub-row">
+        <div class="col-sm-3 abbr" style="position: relative;">
+          <img src="./assets/img/publications/WorldMemBench.png" class="teaser img-fluid z-depth-1" alt="Overview of WorldMemBench" />
+          <abbr class="badge">ICLR 2027</abbr>
+        </div>
+        <div class="col-sm-9" style="position: relative;">
+          <div class="title">
+            <a href="https://arxiv.org/abs/2610.19063" style="color: rgba(52, 99, 192, 0.92);">
+              WorldMemBench: A Comprehensive Benchmark for Memory of Video World Models
+            </a>
+          </div>
+          Nan Zhou*, <a href='https://jianxgao.github.io'>Jianxiong Gao</a>*, <a href='https://github.com/qiuyu96'>Qiuyu Wang</a>, <a href='https://encounter1997.github.io'>Wen Wang</a>, <a href='https://oiiiwjh.github.io/'>Jiahao Wang</a>, Yufeng Yuan, <a href='https://list0830.github.io'>Shuaiting Li</a>, <a href='https://ken-ouyang.github.io'>Hao Ouyang</a>, <a href='https://shenyujun.github.io'>Yujun Shen</a>, <a href='https://scholar.google.com/citations?user=H42slBQAAAAJ'>Weiming Lu</a>, <a href='https://scholar.google.com/citations?user=fqOwFhQAAAAJ'>Jun Xiao</a>, <a href='https://scholar.google.com/citations?user=TDNRQ_MAAAAJ'>Yueting Zhuang</a>, <a href='https://github.com/tricktreat'>Yongliang Shen</a>†
+          <div class="periodical"><em><strong>ICLR 2027 (* equal contribution)</strong></em></div>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2610.19063" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
+            <a href="https://zjureal.com/WorldMemBench/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project page</a>
+            <a href="https://github.com/ZJU-REAL/WorldMemBench" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Github</a>
+            <a href="https://huggingface.co/datasets/rescuerz/WorldMemBench" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">HuggingFace</a>
+            <img src="https://img.shields.io/github/stars/ZJU-REAL/WorldMemBench?style=social" style="margin-top:1px; vertical-align:middle;" />
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="pub-row">
+        <div class="col-sm-3 abbr" style="position: relative;">
           <img src="./assets/img/publications/lingbot-world-v2.png" class="teaser img-fluid z-depth-1" />
         </div>
         <div class="col-sm-9" style="position: relative;">

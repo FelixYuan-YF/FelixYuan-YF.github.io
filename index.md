@@ -15,6 +15,8 @@ I am a master's student in the School of Intelligence Science and Technology at 
 
 <h2 id="updates">📣 Updates</h2>
 
+- **[Dec. 2026]** Our paper [TRACER](https://arxiv.org/abs/2612.35525) is now available on arXiv! Check out the [project page](https://felixyuan-yf.github.io/TRACER/), [code](https://github.com/FelixYuan-YF/TRACER), and [model checkpoints](https://huggingface.co/FelixYuan-YF/TRACER).
+- **[Dec. 2026]** Our paper [WorldMemBench](https://arxiv.org/abs/2610.19063) has been accepted to ICLR 2027!
 - **[Jul. 2026]** The technical report of [LingBot World v2](https://arxiv.org/abs/2607.07534) is available now. Check out the [project page](https://technology.robbyant.com/lingbot-world-v2) and [GitHub repo](https://github.com/Robbyant/lingbot-world-v2) for more details.
 - **[Feb. 2026]** SpatialVID is accepted by CVPR 2026! Check out our [project page](https://nju-3dv.github.io/projects/SpatialVID/) for more details.
 
