@@ -17,10 +17,10 @@
           <div class="periodical"><em><strong>arXiv 2026 (* equal contribution)</strong></em></div>
           <div class="links">
             <a href="https://arxiv.org/abs/2612.35525" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
-            <a href="https://felixyuan-yf.github.io/TRACER/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project page</a>
-            <a href="https://github.com/FelixYuan-YF/TRACER" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Github</a>
-            <a href="https://huggingface.co/FelixYuan-YF/TRACER" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">HuggingFace</a>
-            <img src="https://img.shields.io/github/stars/FelixYuan-YF/TRACER?style=social" style="margin-top:1px; vertical-align:middle;" alt="TRACER GitHub stars" />
+            <a href="https://robbyant-research.github.io/TRACER/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project page</a>
+            <a href="https://github.com/robbyant-research/TRACER" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Github</a>
+            <a href="https://huggingface.co/Robbyant-Research/TRACER" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">HuggingFace</a>
+            <img src="https://img.shields.io/github/stars/robbyant-research/TRACER?style=social" style="margin-top:1px; vertical-align:middle;" alt="TRACER GitHub stars" />
           </div>
         </div>
       </div>
